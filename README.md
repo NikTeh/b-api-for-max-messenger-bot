@@ -16,7 +16,7 @@
 ### 1. Клонирование и установка зависимостей
 Выполните в терминале:
 ```bash
-git clone https://github.com
+git clone https://github.com/NikTeh/b-api-for-max-messenger-bot.git
 cd b-api-for-max-messenger-bot
 npm install
 ```
