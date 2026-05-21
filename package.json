@@ -1,0 +1,17 @@
+{
+  "name": "b-api-for-max-messenger-bot",
+  "version": "1.0.0",
+  "description": "Быстрый шаблон чат-бота для мессенджера MAX через шлюз b-api.ru",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["max-messenger", "bot", "api-gateway", "b-api", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "express": "^4.18.2"
+  }
+}
